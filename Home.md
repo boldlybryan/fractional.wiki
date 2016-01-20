@@ -23,6 +23,7 @@ Explain the grid
 * footer
 * Banners
 * Menus (dropdowns, etc)
+* Empty states
 
 ### Templates
 * Blog
