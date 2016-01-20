@@ -17,3 +17,19 @@ Explain the grid
 * forms
 * tables
 * code blocks
+
+### Components (Patterns?)
+* Navigation(s)
+* footer
+* Banners
+* Menus (dropdowns, etc)
+
+### Templates
+* Blog
+* Landing page
+* Product page
+* Marketing page
+
+### Themes
+* Material
+* iOS-y
